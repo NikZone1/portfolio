@@ -13,6 +13,5 @@ export default function Hero() {
     <motion.div className="portrait-shell" initial={{ opacity: 0, scale: .9 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: .35, duration: .8 }}>
       <div className="portrait-glow" /><div className="portrait-placeholder"><img src="/nikhil-sindhe.png" alt="Nikhil D Sindhe" /></div>
     </motion.div>
-    <div className="vertical-mark">BACKEND SYSTEMS * AI-POWERED APPLICATIONS * DEVOPS </div>
   </section>
 }

@@ -4,10 +4,11 @@ export const portfolioData = {
   intro: "Backend Developer focused on building scalable, high-performance systems. I design robust APIs, optimize system performance, and build production-grade backend solutions with real-world impact.",
   availability: "Open to select opportunities",
   skills: [
-    { category: "Programming", number: "01", items: ["JavaScript", "Python", "SQL", "Java"] },
-    { category: "Backend", number: "02", items: ["Node.js", "Express.js", "Flask", "Django"] },
-    { category: "Data", number: "03", items: ["MongoDB", "PostgreSQL", "Redis", "Kafka"] },
-    { category: "Cloud & DevOps", number: "04", items: ["Docker", "Kubernetes", "Jenkins", "AWS", "Azure", "Nginx"] }
+    { category: "Programming", number: "01", items: ["JavaScript", "Python", "SQL"] },
+    { category: "Frameworks & Libraries", number: "02", items: ["Node.js", "Express.js", "React.js", "Flask"] },
+    { category: "Databases", number: "03", items: ["MongoDB", "PostgreSQL", "Redis", "BullMQ", "Kafka"] },
+    { category: "DevOps & Cloud", number: "04", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "Azure", "Nginx", "Linux"] },
+    { category: "Tools & Others", number: "05", items: ["REST APIs", "Microservices", "OIDC", "JWT", "Joi", "Git"] }
   ],
   experience: [
     {
@@ -24,9 +25,9 @@ export const portfolioData = {
     }
   ],
   projects: [
-    { number: "01", title: "CodeSense", type: "AI-powered code reviewer", description: "An automated code-review platform that delivers context-aware feedback on performance, errors, structure, security, and optimization across multiple languages.", techStack: ["React", "Flask", "Ollama", "LLaMA 3.2", "GitHub Actions"], github: "https://github.com/NikZone1/codesense", tone: "violet" },
-    { number: "02", title: "House Hunt Hero", type: "ML house price prediction", description: "A machine-learning project that predicts house prices using Linear Regression, RMSE, feature engineering, and data visualization.", techStack: ["Python", "NumPy", "Pandas", "Flask"], github: "#", tone: "lime" },
-    { number: "03", title: "E-commerce test automation", type: "QA automation", description: "A scalable automation suite for functional tests, checkout flows, billing updates, test data creation, logging, and reporting.", techStack: ["Java", "Selenium WebDriver"], github: "#", tone: "orange" }
+    { number: "01", title: "EventRelay", type: "Webhook delivery system", description: "A multi-tenant event-ingestion and webhook-delivery system with API-key authentication, idempotency, Kafka processing, automatic retries, and dead-letter handling.", techStack: ["Node.js", "Express.js", "PostgreSQL", "Kafka", "Docker", "Distributed Systems"], github: "https://github.com/NikZone1/EventRelay", tone: "violet" },
+    { number: "02", title: "CodeSense", type: "AI-powered code reviewer", description: "An automated code-review platform that delivers context-aware feedback on performance, errors, structure, security, and optimization across multiple languages.", techStack: ["React", "Flask", "Ollama", "LLaMA 3.2", "GitHub Actions"], github: "https://github.com/NikZone1/codesense", tone: "lime" },
+    { number: "03", title: "House Hunt Hero", type: "ML house price prediction", description: "A machine-learning project that predicts house prices using Linear Regression, RMSE, feature engineering, and data visualization.", techStack: ["Python", "NumPy", "Pandas", "Flask"], github: "#", tone: "orange" }
   ],
   contact: { email: "nikhil.sindhe123@gmail.com", github: "https://github.com/NikZone1", linkedin: "https://www.linkedin.com/in/nikhilsindhe/", resume: "/Nikhil-D-Sindhe_Resume.pdf" }
 }
