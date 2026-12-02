@@ -8,7 +8,7 @@ export const portfolioData = {
     { category: "Frameworks & Libraries", number: "02", items: ["Node.js", "Express.js", "React.js", "Flask"] },
     { category: "Databases", number: "03", items: ["MongoDB", "PostgreSQL", "Redis", "BullMQ", "Kafka"] },
     { category: "DevOps & Cloud", number: "04", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "Azure", "Nginx", "Linux"] },
-    { category: "Tools & Others", number: "05", items: ["REST APIs", "Microservices", "OIDC", "JWT", "Joi", "Git"] }
+    { category: "Tools & Others", number: "05", items: ["REST APIs", "Microservices", "OIDC", "JWT", "Joi", "Git", "Postman", "Selenium WebDriver"] }
   ],
   experience: [
     {
@@ -29,5 +29,5 @@ export const portfolioData = {
     { number: "02", title: "CodeSense", type: "AI-powered code reviewer", description: "An automated code-review platform that delivers context-aware feedback on performance, errors, structure, security, and optimization across multiple languages.", techStack: ["React", "Flask", "Ollama", "LLaMA 3.2", "GitHub Actions"], github: "https://github.com/NikZone1/codesense", tone: "lime" },
     { number: "03", title: "House Hunt Hero", type: "ML house price prediction", description: "A machine-learning project that predicts house prices using Linear Regression, RMSE, feature engineering, and data visualization.", techStack: ["Python", "NumPy", "Pandas", "Flask"], github: "#", tone: "orange" }
   ],
-  contact: { email: "nikhil.sindhe123@gmail.com", github: "https://github.com/NikZone1", linkedin: "https://www.linkedin.com/in/nikhilsindhe/", resume: "/Nikhil-D-Sindhe_Resume.pdf" }
+  contact: { email: "nikhil.sindhe123@gmail.com", github: "https://github.com/NikZone1", linkedin: "https://www.linkedin.com/in/nikhilsindhe/", leetcode: "https://leetcode.com/u/nikzop99/", resume: "/Nikhil-D-Sindhe_Resume.pdf" }
 }
