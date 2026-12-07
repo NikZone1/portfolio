@@ -57,6 +57,8 @@ h1,h2,h3,p { margin:0; }.hero h1 { font-size:clamp(60px,9.2vw,142px); letter-spa
 @media(min-width:901px){.hero-inner{transform:translateX(-5vw)}.portrait-shell{right:13vw}}
 @media(min-width:901px){.portrait-shell{right:20vw;top:25%}.hero-meta{width:calc(100% + 18vw)}.hero-bottom{justify-content:flex-start;gap:22px}.round-link{width:46px;height:46px;flex:0 0 46px}.round-link svg{width:20px;height:20px}}
 @media(min-width:901px){.nav-cta{transform:translateX(8vw)}}
+@media(min-width:901px){.nav-cta{transform:translateX(5vw)}}
+.nav-cta{border-bottom:0}.nav-cta svg{color:#d7ff3f}
 @media(min-width:901px){.hero-inner{transform:translateX(-2vw)}}
 @media(min-width:901px){.portrait-shell{right:16vw}}
 @media(min-width:901px){.hero-meta{width:calc(100% + 4vw)}.hero-meta>div{padding-right:2px}}
